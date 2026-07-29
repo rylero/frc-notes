@@ -1,2 +1,18 @@
+# Private notes (not published)
 AI Codebase Quality
 .claude
+
+# Quartz build artifacts
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+.quartz-cache
+.quartz/
+quartz/cli/tui/dist/
+
+# Obsidian workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+.DS_Store

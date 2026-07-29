@@ -2,7 +2,11 @@
 configuration:
   pageTitle: FRC Notes
   pageTitleSuffix: ""
-  enableSPA: true
+  # Off: the SPA router pushes folder URLs without a trailing slash, which
+  # GitHub Pages 301s. The URL bar keeps the un-slashed form, so relative
+  # links resolve one directory too high (/Design/Turret instead of
+  # /frc-notes/Design/Turret). Full page loads follow the redirect properly.
+  enableSPA: false
   enablePopovers: true
   analytics:
     provider: null

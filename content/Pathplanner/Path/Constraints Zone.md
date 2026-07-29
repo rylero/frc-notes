@@ -1,0 +1,1 @@
+A Holder record for [[Path Constraints]] that has a min and max position (stored using the path parameter of the [[Bézier Curves|Bézier Curve]])

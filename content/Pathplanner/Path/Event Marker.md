@@ -1,0 +1,1 @@
+Record class for storing a command trigger to run at a specific position or range of positions. Positions are stored using path parameter.

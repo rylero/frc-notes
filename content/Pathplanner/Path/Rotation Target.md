@@ -1,0 +1,1 @@
+Record class for storing a position and rotation for a waypoint. Position is stored using path parameter.

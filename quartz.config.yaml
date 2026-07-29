@@ -126,7 +126,7 @@ plugins:
   - source: github:quartz-community/tag-page
     enabled: true
   - source: github:quartz-community/explorer
-    enabled: false
+    enabled: true
     layout:
       position: left
       priority: 50
@@ -214,8 +214,11 @@ plugins:
     enabled: true
     options: {}
     order: 50
+  # Parses the "---" frontmatter block. With this off, "title:" is not read and
+  # the delimiters render as a horizontal rule, so no page gets a heading.
+  # hidePropertiesView keeps the parsing but drops the properties table.
   - source: github:quartz-community/note-properties
-    enabled: false
+    enabled: true
     options:
       includeAll: false
       includedProperties:
@@ -223,7 +226,7 @@ plugins:
         - tags
         - aliases
       excludedProperties: []
-      hidePropertiesView: false
+      hidePropertiesView: true
       delimiters: ---
       language: yaml
     order: 5

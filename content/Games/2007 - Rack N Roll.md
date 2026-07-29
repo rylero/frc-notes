@@ -1,3 +1,7 @@
+---
+title: 2007 - Rack N' Roll
+---
+
 - 2^N scoring - maxed at 256
 - Bonus points for robots above heights
 - Central scoring, shared places to score

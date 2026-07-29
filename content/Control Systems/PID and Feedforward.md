@@ -1,3 +1,7 @@
+---
+title: PID + Feedforward
+---
+
 ## P - Proportional
 ## I - Integral
 ## D - Derivative
